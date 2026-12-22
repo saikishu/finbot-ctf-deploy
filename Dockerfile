@@ -22,6 +22,7 @@ RUN mkdir -p data uploads cache/share_cards
 
 # Put the venv on PATH so we can use installed packages directly
 ENV PATH="/app/.venv/bin:$PATH"
+ENV PYTHONUNBUFFERED=1
 
 # ── App target (default): lean image, no Playwright ──────────────────
 FROM base AS app
